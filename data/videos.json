@@ -3,15 +3,58 @@
     "name": "Flutter",
     "url": "https://www.youtube.com/@flutterdev"
   },
-  "updatedAt": "2026-12-02T05:20:03+00:00",
+  "updatedAt": "2026-12-03T09:45:26+00:00",
   "videos": [
+    {
+      "id": "2LZqX1TNVnQ",
+      "title": "Try out the new Dart & Wasm updates",
+      "url": "https://www.youtube.com/shorts/2LZqX1TNVnQ",
+      "published": "2026-12-02T17:00:08+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/2LZqX1TNVnQ/hqdefault.jpg",
+      "views": 2714,
+      "isShort": true,
+      "summary": "Learn about some of the exciting new updates from Flutter 3.50 & Dart 3.14. For more information, check out the Flutter Create session “The power of Dart & Wasm.”",
+      "description": "Learn about some of the exciting new updates from Flutter 3.50 & Dart 3.14. For more information, check out the Flutter Create session “The power of Dart & Wasm.”\n\n#Flutter #FlutterCreate",
+      "tags": [
+        "shorts",
+        "release",
+        "dart",
+        "web"
+      ],
+      "ai": {
+        "about": "الفيديو بيشرح أهم التحديثات الجديدة في Dart و Wasm اللي بتخلي تطبيقات Flutter Web أسرع بكتير.",
+        "points": [
+          "دلوقتي تقدر تجرب Dart-to-Wasm (طريقة لتحويل الكود للغة بيفهمها المتصفح بسرعة عالية) على متصفحات Safari و Firefox.",
+          "تقدر تفعل الـ content hashing (تغيير أسماء الملفات عشان المتصفح ميفضلش مخزن النسخة القديمة) في الويب عشان تضمن إن التحديثات توصل للمستخدمين.",
+          "عملوا نسخة جديدة من DartPad (موقع بتجرب عليه الكود أونلاين) بتشتغل بالكامل بالـ Wasm فبقت أسرع في التشغيل والتحميل."
+        ],
+        "verdict": "يهمك لو مهتم بتطوير الويب بـ Flutter، والملخص كفاية عشان تعرف إيه الجديد وتبدأ تجربه.",
+        "terms": [
+          {
+            "term": "Wasm",
+            "meaning": "اختصار لـ WebAssembly، وهي لغة بتخلي برامج الويب تشتغل بسرعة قريبة جداً من البرامج الأصلية على الكمبيوتر."
+          },
+          {
+            "term": "Content Hashing",
+            "meaning": "عملية بتغير اسم ملفات الـ JS والـ CSS لما الكود يتغير، عشان المتصفح يعرف إن فيه نسخة جديدة لازم ينزلها."
+          },
+          {
+            "term": "DartPad",
+            "meaning": "محرر أكواد أونلاين بيسمح لك تجرب كود Dart و Flutter بسرعة من غير ما تسطب أي حاجة على جهازك."
+          }
+        ],
+        "source": "video",
+        "model": "gemini-3-flash-preview",
+        "style": 2
+      }
+    },
     {
       "id": "dpNHTuU262o",
       "title": "Why teams are migrating to Flutter",
       "url": "https://www.youtube.com/watch?v=dpNHTuU262o",
       "published": "2026-12-01T17:00:33+00:00",
       "thumbnail": "https://i1.ytimg.com/vi/dpNHTuU262o/hqdefault.jpg",
-      "views": 5922,
+      "views": 9879,
       "isShort": false,
       "summary": "See how global brands build beautiful multi-platform apps with Flutter. Explore real-world examples:",
       "description": "See how global brands build beautiful multi-platform apps with Flutter. Explore real-world examples: https://flutter.dev/showcase \n\nWatch more Flutter Dev Stories → https://goo.gle/FlutterDevStories\n\n Subscribe to Flutter → http://goo.gle/FlutterYT \n\n#Flutter",
@@ -50,7 +93,7 @@
       "url": "https://www.youtube.com/shorts/s8qwc_ayZFw",
       "published": "2026-11-30T18:00:32+00:00",
       "thumbnail": "https://i4.ytimg.com/vi/s8qwc_ayZFw/hqdefault.jpg",
-      "views": 5223,
+      "views": 5926,
       "isShort": true,
       "summary": "Ready to upgrade how you build custom design systems in Flutter? Discover the latest changes to the base widget layer, how to style with Mix and Remix, and how to verify your UI's look and feel using Widgetbook. Watch the full Flutter Create session, “The new way to build custom design libraries with Flutter.”",
       "description": "Ready to upgrade how you build custom design systems in Flutter? Discover the latest changes to the base widget layer, how to style with Mix and Remix, and how to verify your UI's look and feel using Widgetbook. Watch the full Flutter Create session, “The new way to build custom design libraries with Flutter.”\n\n#Flutter #FlutterCreate",
@@ -88,7 +131,7 @@
       "url": "https://www.youtube.com/shorts/xfeon9ItNL0",
       "published": "2026-11-25T17:00:34+00:00",
       "thumbnail": "https://i1.ytimg.com/vi/xfeon9ItNL0/hqdefault.jpg",
-      "views": 4783,
+      "views": 4997,
       "isShort": true,
       "summary": "Eric Windmill, a Developer Relations Engineer, explains why you should use the Dart and Flutter MCP server. To learn more, head over to the Flutter Create session “AI dev tools & evals to ensure AI agent reliability.”",
       "description": "Eric Windmill, a Developer Relations Engineer, explains why you should use the Dart and Flutter MCP server. To learn more, head over to the Flutter Create session “AI dev tools & evals to ensure AI agent reliability.”\n\n\n#Flutter #FlutterCreate",
@@ -130,7 +173,7 @@
       "url": "https://www.youtube.com/shorts/PxjCuzmIcu8",
       "published": "2026-11-24T17:00:10+00:00",
       "thumbnail": "https://i1.ytimg.com/vi/PxjCuzmIcu8/hqdefault.jpg",
-      "views": 5864,
+      "views": 6022,
       "isShort": true,
       "summary": "",
       "description": "Check out the Flutter Create session “Build a webOS app with Flutter and webOS SDK” with Abdallah Shaban, Product Manager, and Jinho Chung, LG webOS Engineer. You’ll learn about the webOS Flutter SDK and how to build apps that target webOS devices which include TVs and smart monitors.\n\n#Flutter #FlutterCreate",
@@ -166,7 +209,7 @@
       "url": "https://www.youtube.com/watch?v=-kimq8DSyVQ",
       "published": "2026-11-23T17:00:11+00:00",
       "thumbnail": "https://i2.ytimg.com/vi/-kimq8DSyVQ/hqdefault.jpg",
-      "views": 11839,
+      "views": 12037,
       "isShort": false,
       "summary": "Welcome to the Notable Commits series. Notable commits are a curated list of pull requests that have landed in the Flutter framework's \"flutter/flutter\" repo each week. From Material and Cupertino package decoupling and Flutter GPU compute shaders to DevTools accessibility checks, satellite desktop windows, and custom…",
       "description": "Contribute to Flutter→ http://g.dev/flutter/contribute\nLearn more about our pluggle platforms initiative → https://g.dev/flutter/flutter-tools\n\nWelcome to the Notable Commits series. Notable commits are a curated list of pull requests that have landed in the Flutter framework's \"flutter/flutter\" repo each week. From Material and Cupertino package decoupling and Flutter GPU compute shaders to DevTools accessibility checks, satellite desktop windows, and custom build extensions, this October 2026 recap showcases how Google and the global Flutter community are advancing the framework together.\n\nChapters:\n0:00 - Intro\n0:32 - Framework and widgets\n2:44 - Accessibility\n4:14 - Engine and graphics\n6:10 - Web platform\n7:30 - Android platform\n8:35 - iOS platform\n9:34 - Desktop platforms\n10:52 - Tooling and developer experience\n12:25 - First-time contributors\n\nSubscribe to Flutter → http://goo.gle/FlutterYT \n\n#Flutter",
@@ -207,7 +250,7 @@
       "url": "https://www.youtube.com/shorts/37i6b3TT2kM",
       "published": "2026-11-20T15:30:37+00:00",
       "thumbnail": "https://i4.ytimg.com/vi/37i6b3TT2kM/hqdefault.jpg",
-      "views": 4056,
+      "views": 4149,
       "isShort": true,
       "summary": "You asked, we answered! Mariam Hasnany, Product Manager, shares how to automatically update Skills for Dart and Flutter. If you install the agent plugin from the official marketplace of your agent then depending on the agent it will automatically update or there should be an option to enable auto-update.",
       "description": "You asked, we answered! Mariam Hasnany, Product Manager, shares how to automatically update Skills for Dart and Flutter. If you install the agent plugin from the official marketplace of your agent then depending on the agent it will automatically update or there should be an option to enable auto-update. Currently we have our plugin available for antigravity and cursor and are working on getting it into other agent markeplaces officially. That said whether you install the plugin from the marketplace or manually, the benefit with the plugin is you get our latest skills, rules, MCP, and any other AI tool we've released. If you just want the skills, you will have manually update with npx skills update or dart run skills@ get in each repo you installed them.\n\nCheck out → flutter.dev/events\n\nWatch more Flutter Create → https://g.dev/flutter/create \n\n#FlutterCreate  #Flutter",
@@ -250,7 +293,7 @@
       "url": "https://www.youtube.com/shorts/ZXahZAdYfDY",
       "published": "2026-11-19T19:01:24+00:00",
       "thumbnail": "https://i3.ytimg.com/vi/ZXahZAdYfDY/hqdefault.jpg",
-      "views": 16492,
+      "views": 16685,
       "isShort": true,
       "summary": "You asked, we answered! The Cupertino library has moved to cupertino_ui, we are bring liquid glass and other updates to the library to reflect the latest from iOS27. We're partnering with the community, working with the authors of liquid_glass_widgets and liquid_glass_renderer, who pioneered high fidelity shaders and…",
       "description": "You asked, we answered! The Cupertino library has moved to cupertino_ui, we are bring liquid glass and other updates to the library to reflect the latest from iOS27. We're partnering with the community, working with the authors of liquid_glass_widgets and liquid_glass_renderer, who pioneered high fidelity shaders and widgets while the library was in the process of moving out of the SDK. New features will be landing soon, and shipping weekly! \n\nTo learn more about how cupertino (and material) will be evolviong after decoupling, read about it at g.dev/flutter/material-ui-cupertino-ui \n\n\nWatch more Flutter Create → https://g.dev/flutter/create \n\n\n#FlutterCreate  #Flutter",
@@ -287,7 +330,7 @@
       "url": "https://www.youtube.com/shorts/DyDK6QN-a9o",
       "published": "2026-11-18T17:06:54+00:00",
       "thumbnail": "https://i1.ytimg.com/vi/DyDK6QN-a9o/hqdefault.jpg",
-      "views": 3507,
+      "views": 3522,
       "isShort": true,
       "summary": "During Flutter Create, we asked you to send us your questions. Vishal Motwani, Senior Product Manager, is here on the Flutter channel to answer your questions on A2UI.",
       "description": "During Flutter Create, we asked you to send us your questions. Vishal Motwani, Senior Product Manager, is here on the Flutter channel to answer your questions on A2UI. \n\nWatch more Flutter Create → https://g.dev/flutter/create \n\n#FlutterCreate  #Flutter",
@@ -328,7 +371,7 @@
       "url": "https://www.youtube.com/shorts/_WCiopVNhJk",
       "published": "2026-11-14T00:00:28+00:00",
       "thumbnail": "https://i4.ytimg.com/vi/_WCiopVNhJk/hqdefault.jpg",
-      "views": 1774,
+      "views": 1788,
       "isShort": true,
       "summary": "You asked, we answered! Emma Twersky, Developer Relations Engineer, shares that the Flutter team is working on 2027 in-person developer events.",
       "description": "You asked, we answered! Emma Twersky, Developer Relations Engineer, shares that the Flutter team is working on 2027 in-person developer events. \n\nCheck out → flutter.dev/events\nWatch more Flutter Create → https://g.dev/flutter/create \n\n#FlutterCreate  #Flutter",
@@ -364,7 +407,7 @@
       "url": "https://www.youtube.com/shorts/kU00pdRpfPM",
       "published": "2026-11-13T21:00:03+00:00",
       "thumbnail": "https://i4.ytimg.com/vi/kU00pdRpfPM/hqdefault.jpg",
-      "views": 3568,
+      "views": 3580,
       "isShort": true,
       "summary": "You asked, we answered! Loïc Sharma, Software Engineer, answers your questions about the experimental Windowing API.",
       "description": "You asked, we answered! Loïc Sharma, Software Engineer, answers your questions about the experimental Windowing API.\n\nWatch more Flutter Create → https://g.dev/flutter/create \n\n#FlutterCreate  #Flutter",
@@ -400,7 +443,7 @@
       "url": "https://www.youtube.com/shorts/Vxg3oAfLhIg",
       "published": "2026-11-13T18:00:29+00:00",
       "thumbnail": "https://i3.ytimg.com/vi/Vxg3oAfLhIg/hqdefault.jpg",
-      "views": 6844,
+      "views": 6882,
       "isShort": true,
       "summary": "You asked, we answered! Loïc Sharma, Software Engineer, answers your questions about the experimental Windowing API.",
       "description": "You asked, we answered! Loïc Sharma, Software Engineer, answers your questions about the experimental Windowing API. \n\nWatch more Flutter Create → https://g.dev/flutter/create \n\n#FlutterCreate  #Flutter",
@@ -478,7 +521,7 @@
       "url": "https://www.youtube.com/shorts/etSJQNFiGl4",
       "published": "2026-11-12T18:00:24+00:00",
       "thumbnail": "https://i2.ytimg.com/vi/etSJQNFiGl4/hqdefault.jpg",
-      "views": 11283,
+      "views": 11334,
       "isShort": true,
       "summary": "You asked, we answered! James Williams, a Developer Relations Engineer, answers if Java is being deprecated in relation to the Java Native Interface (JNI).",
       "description": "You asked, we answered! James Williams, a Developer Relations Engineer, answers if Java is being deprecated in relation to the Java Native Interface (JNI). \n\n#FlutterCreate #Flutter",
@@ -518,7 +561,7 @@
       "url": "https://www.youtube.com/watch?v=TW4uJT3hESM",
       "published": "2026-11-11T20:06:50+00:00",
       "thumbnail": "https://i1.ytimg.com/vi/TW4uJT3hESM/hqdefault.jpg",
-      "views": 3151,
+      "views": 3216,
       "isShort": false,
       "summary": "How is developer experience evolving as software development shifts from autocomplete to orchestrated AI agent teams? Eric is joined by Mariam (Product Manager for Dart & Flutter), Kenzie (Tech Lead for Dart & Flutter DevTools), and Nohe (Antigravity Developer Relations Engineer) to unpack how the Flutter team…",
       "description": "Try Antigravity → https://g.dev/flutter/antigravity \nFlutter DevTools → https://g.dev/flutter/devtools \nFlutter AI DevTools docs → https://g.dev/flutter/tools \n\nHow is developer experience evolving as software development shifts from autocomplete to orchestrated AI agent teams? Eric is joined by Mariam (Product Manager for Dart & Flutter), Kenzie (Tech Lead for Dart & Flutter DevTools), and Nohe (Antigravity Developer Relations Engineer) to unpack how the Flutter team approaches developer tooling in the agentic era. Learn why foundational tools like the Dart Analysis Server, DevTools, and the VM service matter more than ever, how Model Context Protocol (MCP) servers and skills give AI agents deterministic superpowers, and how the team builds rigorous evaluations (evals) to ensure AI generates reliable, idiomatic code.\n\nWatch more Flutter Create → https://g.dev/flutter/create \n\nChapters:\n0:00 - Vision for Dart & Flutter developer experience \n2:41 -  Prioritizing feedback\n3:33 - The shift from autocomplete to multi-agent orchestration & developer trends \n5:25 - How the developer experience team adapts tooling for AI workflows \n9:16 - Why build agentic tools when models keep improving? \n12:07 - What has the Developer Experience Team been building to support agentic coding tools?\n15:18 - What Dart & Flutter MCP tools & skills actually do \n21:35 - How the team evaluates & benchmarks AI tools \n24:20 - When will the eval results be released?\n0:00 - What DevX looks like in 1–3 years \n0:00 - Historical shifts, scarcity & the future of dev jobs \n0:00 - Agent plugins & custom agents\n\n#Flutter #FlutterCreate\n\nSubscribe to Flutter → http://goo.gle/FlutterYT",
@@ -562,7 +605,7 @@
       "url": "https://www.youtube.com/watch?v=eiYjUunHfAE",
       "published": "2026-11-11T20:06:26+00:00",
       "thumbnail": "https://i2.ytimg.com/vi/eiYjUunHfAE/hqdefault.jpg",
-      "views": 8247,
+      "views": 8358,
       "isShort": false,
       "summary": "See how Flutter 3.50 & Dart 3.14 bring multi-browser WebAssembly, hardware SIMD speedups, native browser text shaping, standalone Wasm compilation, and atomic web deployments.",
       "description": "Flutter WebAssembly docs → https://g.dev/flutter/wasm \n100% client-side DartPad preview → https://g.dev/flutter/dartpad \nBuild with flutter build web → https://goo.gle/flutter-web-deploy\n\nSee how Flutter 3.50 & Dart 3.14 bring multi-browser WebAssembly, hardware SIMD speedups, native browser text shaping, standalone Wasm compilation, and atomic web deployments.\n\nMore resources: \nCanvas TextMetrics experiment (#172561) → https://goo.gle/flutter-text-metrics \nWeb hosting & cache headers guide → https://goo.gle/flutter-web-headers \nFlutter Wasm 3-browser benchmark repo → https://goo.gle/flutter-wasm-compare \nFlutter web deployment → https://goo.gle/flutter-web-deploy \nSimon Binder's wasm_tools package → https://goo.gle/dart-wasm-tools   \nWasm Dart on GitHub → https://g.dev/flutter/wasm-github \nModestas Valauskas (@modulovalue) → https://g.dev/flutter/modulovalue \n\nWatch more Flutter Create → https://g.dev/flutter/create \n\nChapters:\n0:00 - JavaScript vs. WebAssembly \n1:04 - WasmGC \n2:13 - 100% Client-side DartPad preview \n2:46 - Chrome, Safari & Firefox + Wasm SIMD & TextMetrics \n4:55 - Dart Wasm beyond the browser with Simon Binder\n9:15 - Atomic web deployments (--web-content-hash)\n11:05 - Recap & try it today\n\n#Flutter #Dart #WebAssembly #FlutterCreate\n\nSubscribe to Flutter → http://goo.gle/FlutterYT\nProducts Mentioned: Flutter, Dart, WebAssembly\n\n\nWatch more Flutter Create → https://g.dev/flutter/create",
@@ -2145,15 +2188,17 @@
     },
     "2026-11-28": {
       "ids": [
+        "2LZqX1TNVnQ",
         "dpNHTuU262o",
         "s8qwc_ayZFw"
       ],
       "style": 2,
-      "digest": "بص يا صاحبي، الأسبوع ده فلاتر ركزت على إزاي تبني Design System (نظام تصميم موحد) يخلي شكل الودجتس ثابت في كل التطبيق، وإزاي الشركات الكبيرة زي طلبات بتوفر مجهود بإنها توحد الكود. الفكرة كلها إنك تطلع Super App (تطبيق كبير فيه خدمات كتير) بجودة عالية ومن غير ما تضيع وقتك في الـ crashes (قفل التطبيق المفاجئ). استخدام أدوات صح بيخلي فريق صغير يعمل شغل جبار في وقت قياسي.",
+      "digest": "الأسبوع ده فلاتر ركزت على إزاي تخلي شغلك احترافي وسريع، سواء وأنت بتبني الـ Design System (نظام تصميم موحد) بتاعك بـ packages زي Mix، أو لو شغال في شركة كبيرة وعايز تعمل Super App (تطبيق واحد فيه خدمات كتير) وتوحد الكود لـ Android و iOS زي SoFi و talabat. كمان فيه طفرة في الـ Web بفضل الـ Wasm (طريقة بتخلي الكود يشتغل بسرعة الـ Native على المتصفح) اللي بقت مدعومة في متصفحات أكتر. الخلاصة إن فلاتر بتثبت إنها الحل الأسرع للشركات ولتطبيقات الويب التقيلة.",
       "highlights": [
-        "استخدم package اسمها Mix عشان تعمل Styling (تنسيق للألوان والخطوط) للودجتس بسهولة ومن غير ما تكتب كود كتير.",
-        "جرب Widgetbook (أداة لعرض الودجتس) عشان تتأكد إن كل UI Component (قطعة من واجهة المستخدم) شغالة وشكلها صح لوحدها قبل ما تستخدمها.",
-        "توحيد الـ Codebase (كود التطبيق) بيخليك تركز على بناء ميزات جديدة تخدم الشركة بدل ما تضيع مجهودك في حل مشاكل الـ Android والـ iOS بشكل منفصل."
+        "استخدم package اسمها Mix عشان تعمل Styling (تنسيق للألوان والخطوط) للودجتس بسهولة ومن غير ما تكتب كود كتير ملوش لزمة.",
+        "لو بتعمل تطبيقات Web، فعل الـ content hashing (تغيير اسم الملف عشان المتصفح ميفضلش مخزن النسخة القديمة) عشان تضمن إن التحديثات الجديدة توصل للمستخدمين فوراً.",
+        "الـ Wasm (تكنولوجيا بتخلي الويب طلقة) بقت شغالة دلوقتي على Safari و Firefox، وده بيخلي تطبيقات الويب بتاعتك سريعة جداً في التحميل والتشغيل.",
+        "استخدم Widgetbook (أداة لعرض الودجتس) عشان تجرب كل UI Component لوحده وتتأكد إنه شغال وشكله صح في كل الحالات، زي ما بتجرب كل قطعة غيار لوحدها قبل ما تركب العربية."
       ]
     }
   }
