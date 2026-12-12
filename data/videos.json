@@ -3,15 +3,56 @@
     "name": "Flutter",
     "url": "https://www.youtube.com/@flutterdev"
   },
-  "updatedAt": "2026-12-11T01:00:58+00:00",
+  "updatedAt": "2026-12-12T01:04:54+00:00",
   "videos": [
+    {
+      "id": "siiQdMJpSPo",
+      "title": "Flutter’s experimental windowing API",
+      "url": "https://www.youtube.com/shorts/siiQdMJpSPo",
+      "published": "2026-12-11T17:00:03+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/siiQdMJpSPo/hqdefault.jpg",
+      "views": 1618,
+      "isShort": true,
+      "summary": "Learn how to create desktop apps that pop with the Flutter Create session “Multi-window on desktop with Flutter.” Loïc shares how you can use Flutter’s experimental windowing APIs to take your desktop app to the next level.",
+      "description": "Learn how to create desktop apps that pop with the Flutter Create session “Multi-window on desktop with Flutter.” Loïc shares how you can use Flutter’s experimental windowing APIs to take your desktop app to the next level.\n\n\n#Flutter #FlutterCreate",
+      "tags": [
+        "shorts",
+        "tutorial"
+      ],
+      "ai": {
+        "about": "الفيديو ده بيعرفك إزاي تستخدم الـ APIs التجريبية الجديدة في Flutter عشان تعمل تطبيقات لسطح المكتب (Desktop) بتدعم كذا شباك (Multi-window - يعني تفتح أكتر من نافذة لنفس التطبيق) في نفس الوقت.",
+        "points": [
+          "Flutter دلوقتي بيجرب طرق جديدة تخليك تفتح أكتر من نافذة (Window) مستقلة في نفس البرنامج بتاعك.",
+          "الميزة دي معمولة بالتعاون بين فريق Flutter وشركة Canonical (الشركة المسؤولة عن نظام Ubuntu) عشان يحسنوا تجربة الـ Desktop.",
+          "تقدر تشوف الشرح العملي كامل في سلسلة Flutter Create على يوتيوب عشان تعرف الكود بيتكتب إزاي وتطبق الميزة دي في برنامجك."
+        ],
+        "verdict": "يهمك جداً لو ناوي تتخصص في عمل برامج Desktop بالـ Flutter، والملخص كفاية لو بس عايز تعرف إن الميزة دي بقت موجودة وبدأت تتطور.",
+        "terms": [
+          {
+            "term": "Experimental API",
+            "meaning": "ميزات برمجية لسه تحت التجربة وممكن تتغير، والهدف منها إن المطورين يجربوها ويدوا رأيهم قبل ما تبقى رسمية."
+          },
+          {
+            "term": "Windowing",
+            "meaning": "القدرة على التحكم في نوافذ البرنامج على الشاشة، زي إنك تفتح نافذة جديدة أو تقفل واحدة تانية."
+          },
+          {
+            "term": "Canonical",
+            "meaning": "دي الشركة الكبيرة اللي بتطور نظام التشغيل الشهير Ubuntu، وهما شغالين مع Flutter عشان يخلوا البرامج تشتغل أحسن على Linux و Desktop."
+          }
+        ],
+        "source": "video",
+        "model": "gemini-3-flash-preview",
+        "style": 2
+      }
+    },
     {
       "id": "r9asTZYLjF0",
       "title": "Records (Technique of the Week)",
       "url": "https://www.youtube.com/watch?v=r9asTZYLjF0",
       "published": "2026-12-08T19:30:16+00:00",
       "thumbnail": "https://i3.ytimg.com/vi/r9asTZYLjF0/hqdefault.jpg",
-      "views": 7947,
+      "views": 8644,
       "isShort": false,
       "summary": "Use records in Dart as lightweight, immutable, anonymous data structures with positional and named fields for cleaner data passing.",
       "description": "Documentation→https://g.dev/flutter/records-docs\n\nUse records in Dart as lightweight, immutable, anonymous data structures with positional and named fields for cleaner data passing.\n\n#Flutter #TechniqueOfTheWeek \n\nWatch more Technique of the Week → https://goo.gle/FlutterTechnique\nSubscribe to Flutter → http://goo.gle/FlutterYT",
@@ -53,7 +94,7 @@
       "url": "https://www.youtube.com/shorts/FzKb8kB_Zvo",
       "published": "2026-12-08T15:00:58+00:00",
       "thumbnail": "https://i3.ytimg.com/vi/FzKb8kB_Zvo/hqdefault.jpg",
-      "views": 2183,
+      "views": 2391,
       "isShort": true,
       "summary": "You asked, we answered! James Williams, a Developer Relations Engineer, answers if Dart JNI could replace MethodChannel?",
       "description": "You asked, we answered! James Williams, a Developer Relations Engineer, answers if Dart JNI could replace MethodChannel?\n\nWatch more Flutter Create → https://g.dev/flutter/create \n\n\n#FlutterCreate  #Flutter",
@@ -94,7 +135,7 @@
       "url": "https://www.youtube.com/shorts/E0Jc4Q8NjAQ",
       "published": "2026-12-07T17:00:09+00:00",
       "thumbnail": "https://i2.ytimg.com/vi/E0Jc4Q8NjAQ/hqdefault.jpg",
-      "views": 4315,
+      "views": 4558,
       "isShort": true,
       "summary": "Discover how Buzz, an open-source workspace where humans and AI agents work together. With features like hot reload for rapid testing and a single codebase for iOS and Android, Flutter was the perfect solution. Hear directly from the Buzz team on how Flutter provided the speed, reliability, and efficiency required to…",
       "description": "Discover how Buzz, an open-source workspace where humans and AI agents work together. With features like hot reload for rapid testing and a single codebase for iOS and Android, Flutter was the perfect solution. Hear directly from the Buzz team on how Flutter provided the speed, reliability, and efficiency required to thrive in a high-demand market. For more information, check out the related video!\n\n#Flutter \n\nWatch more Flutter Dev Stories → https://goo.gle/FlutterDevStories \n\nProducts Mentioned: Flutter",
@@ -131,7 +172,7 @@
       "url": "https://www.youtube.com/shorts/ZsdANYmU--4",
       "published": "2026-12-03T17:00:10+00:00",
       "thumbnail": "https://i3.ytimg.com/vi/ZsdANYmU--4/hqdefault.jpg",
-      "views": 9527,
+      "views": 9774,
       "isShort": true,
       "summary": "Network reliance, data privacy, and cost are three major reasons to begin building with LiteRT-LM and Gemma. To learn more, check out the Flutter Create session “How to build on-device AI in Flutter with LiteRT-LM and Gemma.”",
       "description": "Network reliance, data privacy, and cost are three major reasons to begin building with LiteRT-LM and Gemma. To learn more, check out the Flutter Create session “How to build on-device AI in Flutter with LiteRT-LM and Gemma.” \n\n#Flutter #FlutterCreate",
@@ -169,7 +210,7 @@
       "url": "https://www.youtube.com/shorts/2LZqX1TNVnQ",
       "published": "2026-12-02T17:00:08+00:00",
       "thumbnail": "https://i3.ytimg.com/vi/2LZqX1TNVnQ/hqdefault.jpg",
-      "views": 5592,
+      "views": 5670,
       "isShort": true,
       "summary": "Learn about some of the exciting new updates from Flutter 3.50 & Dart 3.14. For more information, check out the Flutter Create session “The power of Dart & Wasm.”",
       "description": "Learn about some of the exciting new updates from Flutter 3.50 & Dart 3.14. For more information, check out the Flutter Create session “The power of Dart & Wasm.”\n\n#Flutter #FlutterCreate",
@@ -212,7 +253,7 @@
       "url": "https://www.youtube.com/watch?v=dpNHTuU262o",
       "published": "2026-12-01T17:00:33+00:00",
       "thumbnail": "https://i1.ytimg.com/vi/dpNHTuU262o/hqdefault.jpg",
-      "views": 13524,
+      "views": 13711,
       "isShort": false,
       "summary": "See how global brands build beautiful multi-platform apps with Flutter. Explore real-world examples:",
       "description": "See how global brands build beautiful multi-platform apps with Flutter. Explore real-world examples: https://flutter.dev/showcase \n\nWatch more Flutter Dev Stories → https://goo.gle/FlutterDevStories\n\n Subscribe to Flutter → http://goo.gle/FlutterYT \n\n#Flutter",
@@ -251,7 +292,7 @@
       "url": "https://www.youtube.com/shorts/s8qwc_ayZFw",
       "published": "2026-11-30T18:00:32+00:00",
       "thumbnail": "https://i4.ytimg.com/vi/s8qwc_ayZFw/hqdefault.jpg",
-      "views": 7127,
+      "views": 7155,
       "isShort": true,
       "summary": "Ready to upgrade how you build custom design systems in Flutter? Discover the latest changes to the base widget layer, how to style with Mix and Remix, and how to verify your UI's look and feel using Widgetbook. Watch the full Flutter Create session, “The new way to build custom design libraries with Flutter.”",
       "description": "Ready to upgrade how you build custom design systems in Flutter? Discover the latest changes to the base widget layer, how to style with Mix and Remix, and how to verify your UI's look and feel using Widgetbook. Watch the full Flutter Create session, “The new way to build custom design libraries with Flutter.”\n\n#Flutter #FlutterCreate",
@@ -289,7 +330,7 @@
       "url": "https://www.youtube.com/shorts/xfeon9ItNL0",
       "published": "2026-11-25T17:00:34+00:00",
       "thumbnail": "https://i1.ytimg.com/vi/xfeon9ItNL0/hqdefault.jpg",
-      "views": 5379,
+      "views": 5397,
       "isShort": true,
       "summary": "Eric Windmill, a Developer Relations Engineer, explains why you should use the Dart and Flutter MCP server. To learn more, head over to the Flutter Create session “AI dev tools & evals to ensure AI agent reliability.”",
       "description": "Eric Windmill, a Developer Relations Engineer, explains why you should use the Dart and Flutter MCP server. To learn more, head over to the Flutter Create session “AI dev tools & evals to ensure AI agent reliability.”\n\n\n#Flutter #FlutterCreate",
@@ -331,7 +372,7 @@
       "url": "https://www.youtube.com/shorts/PxjCuzmIcu8",
       "published": "2026-11-24T17:00:10+00:00",
       "thumbnail": "https://i1.ytimg.com/vi/PxjCuzmIcu8/hqdefault.jpg",
-      "views": 6656,
+      "views": 6702,
       "isShort": true,
       "summary": "",
       "description": "Check out the Flutter Create session “Build a webOS app with Flutter and webOS SDK” with Abdallah Shaban, Product Manager, and Jinho Chung, LG webOS Engineer. You’ll learn about the webOS Flutter SDK and how to build apps that target webOS devices which include TVs and smart monitors.\n\n#Flutter #FlutterCreate",
@@ -367,7 +408,7 @@
       "url": "https://www.youtube.com/watch?v=-kimq8DSyVQ",
       "published": "2026-11-23T17:00:11+00:00",
       "thumbnail": "https://i2.ytimg.com/vi/-kimq8DSyVQ/hqdefault.jpg",
-      "views": 13079,
+      "views": 13113,
       "isShort": false,
       "summary": "Welcome to the Notable Commits series. Notable commits are a curated list of pull requests that have landed in the Flutter framework's \"flutter/flutter\" repo each week. From Material and Cupertino package decoupling and Flutter GPU compute shaders to DevTools accessibility checks, satellite desktop windows, and custom…",
       "description": "Contribute to Flutter→ http://g.dev/flutter/contribute\nLearn more about our pluggle platforms initiative → https://g.dev/flutter/flutter-tools\n\nWelcome to the Notable Commits series. Notable commits are a curated list of pull requests that have landed in the Flutter framework's \"flutter/flutter\" repo each week. From Material and Cupertino package decoupling and Flutter GPU compute shaders to DevTools accessibility checks, satellite desktop windows, and custom build extensions, this October 2026 recap showcases how Google and the global Flutter community are advancing the framework together.\n\nChapters:\n0:00 - Intro\n0:32 - Framework and widgets\n2:44 - Accessibility\n4:14 - Engine and graphics\n6:10 - Web platform\n7:30 - Android platform\n8:35 - iOS platform\n9:34 - Desktop platforms\n10:52 - Tooling and developer experience\n12:25 - First-time contributors\n\nSubscribe to Flutter → http://goo.gle/FlutterYT \n\n#Flutter",
@@ -408,7 +449,7 @@
       "url": "https://www.youtube.com/shorts/37i6b3TT2kM",
       "published": "2026-11-20T15:30:37+00:00",
       "thumbnail": "https://i4.ytimg.com/vi/37i6b3TT2kM/hqdefault.jpg",
-      "views": 4393,
+      "views": 4429,
       "isShort": true,
       "summary": "You asked, we answered! Mariam Hasnany, Product Manager, shares how to automatically update Skills for Dart and Flutter. If you install the agent plugin from the official marketplace of your agent then depending on the agent it will automatically update or there should be an option to enable auto-update.",
       "description": "You asked, we answered! Mariam Hasnany, Product Manager, shares how to automatically update Skills for Dart and Flutter. If you install the agent plugin from the official marketplace of your agent then depending on the agent it will automatically update or there should be an option to enable auto-update. Currently we have our plugin available for antigravity and cursor and are working on getting it into other agent markeplaces officially. That said whether you install the plugin from the marketplace or manually, the benefit with the plugin is you get our latest skills, rules, MCP, and any other AI tool we've released. If you just want the skills, you will have manually update with npx skills update or dart run skills@ get in each repo you installed them.\n\nCheck out → flutter.dev/events\n\nWatch more Flutter Create → https://g.dev/flutter/create \n\n#FlutterCreate  #Flutter",
@@ -451,7 +492,7 @@
       "url": "https://www.youtube.com/shorts/ZXahZAdYfDY",
       "published": "2026-11-19T19:01:24+00:00",
       "thumbnail": "https://i3.ytimg.com/vi/ZXahZAdYfDY/hqdefault.jpg",
-      "views": 17595,
+      "views": 17678,
       "isShort": true,
       "summary": "You asked, we answered! The Cupertino library has moved to cupertino_ui, we are bring liquid glass and other updates to the library to reflect the latest from iOS27. We're partnering with the community, working with the authors of liquid_glass_widgets and liquid_glass_renderer, who pioneered high fidelity shaders and…",
       "description": "You asked, we answered! The Cupertino library has moved to cupertino_ui, we are bring liquid glass and other updates to the library to reflect the latest from iOS27. We're partnering with the community, working with the authors of liquid_glass_widgets and liquid_glass_renderer, who pioneered high fidelity shaders and widgets while the library was in the process of moving out of the SDK. New features will be landing soon, and shipping weekly! \n\nTo learn more about how cupertino (and material) will be evolviong after decoupling, read about it at g.dev/flutter/material-ui-cupertino-ui \n\n\nWatch more Flutter Create → https://g.dev/flutter/create \n\n\n#FlutterCreate  #Flutter",
@@ -488,7 +529,7 @@
       "url": "https://www.youtube.com/shorts/DyDK6QN-a9o",
       "published": "2026-11-18T17:06:54+00:00",
       "thumbnail": "https://i1.ytimg.com/vi/DyDK6QN-a9o/hqdefault.jpg",
-      "views": 3573,
+      "views": 3576,
       "isShort": true,
       "summary": "During Flutter Create, we asked you to send us your questions. Vishal Motwani, Senior Product Manager, is here on the Flutter channel to answer your questions on A2UI.",
       "description": "During Flutter Create, we asked you to send us your questions. Vishal Motwani, Senior Product Manager, is here on the Flutter channel to answer your questions on A2UI. \n\nWatch more Flutter Create → https://g.dev/flutter/create \n\n#FlutterCreate  #Flutter",
@@ -529,7 +570,7 @@
       "url": "https://www.youtube.com/shorts/_WCiopVNhJk",
       "published": "2026-11-14T00:00:28+00:00",
       "thumbnail": "https://i4.ytimg.com/vi/_WCiopVNhJk/hqdefault.jpg",
-      "views": 1824,
+      "views": 1826,
       "isShort": true,
       "summary": "You asked, we answered! Emma Twersky, Developer Relations Engineer, shares that the Flutter team is working on 2027 in-person developer events.",
       "description": "You asked, we answered! Emma Twersky, Developer Relations Engineer, shares that the Flutter team is working on 2027 in-person developer events. \n\nCheck out → flutter.dev/events\nWatch more Flutter Create → https://g.dev/flutter/create \n\n#FlutterCreate  #Flutter",
@@ -2364,15 +2405,16 @@
       "ids": [
         "E0Jc4Q8NjAQ",
         "FzKb8kB_Zvo",
-        "r9asTZYLjF0"
+        "r9asTZYLjF0",
+        "siiQdMJpSPo"
       ],
       "style": 2,
-      "digest": "الأسبوع ده Flutter ركزت على إزاي الـ AI agents (برامج ذكاء اصطناعي بتنفذ مهام) بتبني تطبيقات قوية زي Buzz بمساعدة الـ packages (مكتبات جاهزة). وفيه نصيحة مهمة إنك تستخدم Pigeon لربط الـ Native (كود الأندرويد والـ iOS الأصلي) بدل الطرق القديمة عشان تريح دماغك من الأخطاء. وكمان Dart سهلت علينا الدنيا بالـ Records عشان نجمع داتا مختلفة من غير زحمة الـ Classes. باختصار، التركيز كله على السرعة ونضافة الكود في الشغل الحقيقي.",
+      "digest": "الأسبوع ده فلوتر ركزت على تحسين الأداء وتسهيل الكود، زي استخدام الـ Records (طريقة تجمع بيها كذا قيمة من غير ما تضطر تعمل Class مخصوص) عشان ترجع كذا قيمة من الفانكشن بسهولة. كمان عرفنا إن الـ Pigeon (أداة بتولد كود تواصل منظم) أحسن بكتير من الطرق القديمة لو عايز تربط تطبيقك بالـ Native. وفي الـ Desktop، بدأوا يجربوا الـ Multi-window (فتح كذا نافذة لنفس البرنامج) بالتعاون مع شركة Canonical. أخيراً، تطبيق Buzz وضح إزاي Flutter بيساعد الشركات تشحن تطبيقات فيها AI agents (برامج ذكاء اصطناعي بتنفذ مهام) بسرعة وجودة عالية.",
       "highlights": [
-        "استخدم الـ Pigeon كبديل أساسي للـ MethodChannel (طريقة التواصل مع الـ native) عشان تضمن إن الكود منظم ومفيهوش أخطاء في أنواع الداتا.",
-        "الـ Records بتخليك ترجع أكتر من قيمة من الـ Function في خطوة واحدة، وده بيغنيك عن عمل Classes ملهاش لازمة وبيحافظ على الـ Type Safety (التأكد إن نوع الداتا صح).",
-        "لو تطبيقك محتاج Performance (سرعة أداء) جبارة في التعامل مع الـ APIs الأساسية، الـ Pigeon FFI هو الاختيار الأنسب ليك.",
-        "تطبيق Buzz بيثبت إن الـ packages اللي المجتمع بيعملها هي سر قوة Flutter في عمل تطبيقات AI متطورة بسرعة Shipping (نشر التطبيق للمستخدمين) عالية."
+        "استخدم الـ Records بدل الـ List<dynamic> لو عايز تجمع داتا مختلفة وترجعها من فانكشن واحدة مع الحفاظ على الـ Type Safety (التأكد إن نوع الداتا صح).",
+        "لو محتاج تربط Flutter بالـ Native، الـ Pigeon والـ Pigeon FFI (طرق للربط السريع مع لغة الجهاز الأساسية) هيدوك أداء أحسن وأخطاء أقل من الـ MethodChannel اليدوي.",
+        "تقدر دلوقتي تجرب الـ Multi-window API في تطبيقات الـ Desktop عشان تفتح كذا نافذة مستقلة وتخلي برنامجك احترافي أكتر.",
+        "الاعتماد على الـ packages (مكتبات جاهزة) الجاهزة في Flutter بيسرع عملية الـ shipping (نشر النسخ الجديدة للمستخدمين) جداً، خصوصاً في المشاريع المعقدة زي منصات الـ AI."
       ]
     }
   }
