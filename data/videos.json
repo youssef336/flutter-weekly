@@ -3,15 +3,56 @@
     "name": "Flutter",
     "url": "https://www.youtube.com/@flutterdev"
   },
-  "updatedAt": "2026-12-16T03:24:44+00:00",
+  "updatedAt": "2026-12-16T18:37:14+00:00",
   "videos": [
+    {
+      "id": "0q6cFma4oqE",
+      "title": "Iterate faster with Flutter",
+      "url": "https://www.youtube.com/shorts/0q6cFma4oqE",
+      "published": "2026-12-16T17:00:32+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/0q6cFma4oqE/hqdefault.jpg",
+      "views": 401,
+      "isShort": true,
+      "summary": "Discover how Buzz, an open-source workspace where humans and AI agents work together. With features like hot reload for rapid testing and a single codebase for iOS and Android, Flutter was the perfect solution. Hear directly from the Buzz team on how Flutter provided the speed, reliability, and efficiency required to…",
+      "description": "Discover how Buzz, an open-source workspace where humans and AI agents work together. With features like hot reload for rapid testing and a single codebase for iOS and Android, Flutter was the perfect solution. Hear directly from the Buzz team on how Flutter provided the speed, reliability, and efficiency required to thrive in a high-demand market. For more information, check out the related video!\n\n#Flutter\n\nWatch more Flutter Dev Stories → https://goo.gle/FlutterDevStories \n\nProducts Mentioned: Flutter",
+      "tags": [
+        "shorts",
+        "ai"
+      ],
+      "ai": {
+        "about": "الفيديو بيعرض إزاي Flutter بيساعد الـ designers يشاركوا في كتابة الكود ويعدلوا التصميم بسرعة بدل ما يبعتوا صور ثابتة.",
+        "points": [
+          "الـ designers بيقدروا يكتبوا كود Flutter ويشوفوا التعديلات فوراً على الـ Simulator (برنامج بيشغل موبايل وهمي على الكمبيوتر).",
+          "خاصية الـ Hot Reload بتخليك تجرب أفكار وتعديلات كتير في ثواني من غير ما تعيد بناء الأبلكيشن من الصفر.",
+          "بدل ما تستلم تصميم ثابت (Static Design)، بتقدر تجرب الـ UI وتشوفه وهو شغال فعلياً وتعدل عليه في لحظتها."
+        ],
+        "verdict": "مهم ليك لو مهتم بالـ Workflow بين الـ Designer والـ Developer، والملخص كفاية جداً.",
+        "terms": [
+          {
+            "term": "Hot Reload",
+            "meaning": "ميزة بتخلي التعديلات اللي بتعملها في الكود تظهر على الشاشة فوراً من غير ما ترستر الأبلكيشن."
+          },
+          {
+            "term": "Simulator",
+            "meaning": "برنامج بيحاكي الموبايل على جهازك عشان تجرب عليه الكود وأنت شغال."
+          },
+          {
+            "term": "Iteration",
+            "meaning": "عملية تجربة وتطوير التصميم أو الكود كذا مرة ورا بعض بسرعة لحد ما يوصل لشكلة النهائي."
+          }
+        ],
+        "source": "video",
+        "model": "gemini-3-flash-preview",
+        "style": 2
+      }
+    },
     {
       "id": "Hh-lM_KM_1I",
       "title": "Flutter notable commits - November 2026",
       "url": "https://www.youtube.com/watch?v=Hh-lM_KM_1I",
       "published": "2026-12-15T19:14:18+00:00",
       "thumbnail": "https://i1.ytimg.com/vi/Hh-lM_KM_1I/hqdefault.jpg",
-      "views": 6018,
+      "views": 12610,
       "isShort": false,
       "summary": "Welcome to the Notable Commits series. Notable commits are a curated list of pull requests that have landed in the Flutter framework's \"flutter/flutter\" and \"flutter/packages\" repos each week. From Material 3 Expressive springs, typography, and buttons to multi-threaded Flutter GPU recording, Android Impeller shader…",
       "description": "Contribute to Flutter → https://g.dev/flutter/contribute\nFlutter Notable Commits → https://goo.gle/4wGTvFb\n\nWelcome to the Notable Commits series. Notable commits are a curated list of pull requests that have landed in the Flutter framework's \"flutter/flutter\" and \"flutter/packages\" repos each week. From Material 3 Expressive springs, typography, and buttons to multi-threaded Flutter GPU recording, Android Impeller shader prewarming, Linux RISC-V support, and SVG filters, this November 2026 year-end recap showcases how Google and the global Flutter community are advancing the framework together.\n\nTry out new features as they land on the main channel! For example, try the new Material 3 Expressive motion springs and buttons in material_ui or spin up a package with flutter create -t package, and let us know what you think on GitHub.\n\n\nChapters:\n0:00 - Intro\n0:30 - Material 3 Expressive\n1:32 - Framework and widgets\n2:41 - Accessibility\n3:15 - Engine and graphics\n4:26 - Web platform\n5:01 - Android platform\n5:37 - iOS platform\n6:13 - Desktop platforms\n7:05 - Tooling and developer experience\n8:34 - Packages and plugins\n9:11 - First-time contributors\n\n\nSubscribe to Flutter → http://goo.gle/FlutterYT \n\n#Flutter",
@@ -53,7 +94,7 @@
       "url": "https://www.youtube.com/shorts/uZmhy7G37Rg",
       "published": "2026-12-14T17:00:08+00:00",
       "thumbnail": "https://i2.ytimg.com/vi/uZmhy7G37Rg/hqdefault.jpg",
-      "views": 2746,
+      "views": 2948,
       "isShort": true,
       "summary": "",
       "description": "Check out the Flutter Create session “Flutter interop with Pigeon FFI” to get started.\n\n#Flutter #FlutterCreate",
@@ -93,7 +134,7 @@
       "url": "https://www.youtube.com/shorts/siiQdMJpSPo",
       "published": "2026-12-11T17:00:03+00:00",
       "thumbnail": "https://i4.ytimg.com/vi/siiQdMJpSPo/hqdefault.jpg",
-      "views": 5363,
+      "views": 5466,
       "isShort": true,
       "summary": "Learn how to create desktop apps that pop with the Flutter Create session “Multi-window on desktop with Flutter.” Loïc shares how you can use Flutter’s experimental windowing APIs to take your desktop app to the next level.",
       "description": "Learn how to create desktop apps that pop with the Flutter Create session “Multi-window on desktop with Flutter.” Loïc shares how you can use Flutter’s experimental windowing APIs to take your desktop app to the next level.\n\n\n#Flutter #FlutterCreate",
@@ -134,7 +175,7 @@
       "url": "https://www.youtube.com/watch?v=r9asTZYLjF0",
       "published": "2026-12-08T19:30:16+00:00",
       "thumbnail": "https://i3.ytimg.com/vi/r9asTZYLjF0/hqdefault.jpg",
-      "views": 10045,
+      "views": 10182,
       "isShort": false,
       "summary": "Use records in Dart as lightweight, immutable, anonymous data structures with positional and named fields for cleaner data passing.",
       "description": "Documentation→https://g.dev/flutter/records-docs\n\nUse records in Dart as lightweight, immutable, anonymous data structures with positional and named fields for cleaner data passing.\n\n#Flutter #TechniqueOfTheWeek \n\nWatch more Technique of the Week → https://goo.gle/FlutterTechnique\nSubscribe to Flutter → http://goo.gle/FlutterYT",
@@ -176,7 +217,7 @@
       "url": "https://www.youtube.com/shorts/FzKb8kB_Zvo",
       "published": "2026-12-08T15:00:58+00:00",
       "thumbnail": "https://i3.ytimg.com/vi/FzKb8kB_Zvo/hqdefault.jpg",
-      "views": 3121,
+      "views": 3135,
       "isShort": true,
       "summary": "You asked, we answered! James Williams, a Developer Relations Engineer, answers if Dart JNI could replace MethodChannel?",
       "description": "You asked, we answered! James Williams, a Developer Relations Engineer, answers if Dart JNI could replace MethodChannel?\n\nWatch more Flutter Create → https://g.dev/flutter/create \n\n\n#FlutterCreate  #Flutter",
@@ -217,7 +258,7 @@
       "url": "https://www.youtube.com/shorts/E0Jc4Q8NjAQ",
       "published": "2026-12-07T17:00:09+00:00",
       "thumbnail": "https://i2.ytimg.com/vi/E0Jc4Q8NjAQ/hqdefault.jpg",
-      "views": 5099,
+      "views": 5154,
       "isShort": true,
       "summary": "Discover how Buzz, an open-source workspace where humans and AI agents work together. With features like hot reload for rapid testing and a single codebase for iOS and Android, Flutter was the perfect solution. Hear directly from the Buzz team on how Flutter provided the speed, reliability, and efficiency required to…",
       "description": "Discover how Buzz, an open-source workspace where humans and AI agents work together. With features like hot reload for rapid testing and a single codebase for iOS and Android, Flutter was the perfect solution. Hear directly from the Buzz team on how Flutter provided the speed, reliability, and efficiency required to thrive in a high-demand market. For more information, check out the related video!\n\n#Flutter \n\nWatch more Flutter Dev Stories → https://goo.gle/FlutterDevStories \n\nProducts Mentioned: Flutter",
@@ -254,7 +295,7 @@
       "url": "https://www.youtube.com/shorts/ZsdANYmU--4",
       "published": "2026-12-03T17:00:10+00:00",
       "thumbnail": "https://i3.ytimg.com/vi/ZsdANYmU--4/hqdefault.jpg",
-      "views": 10409,
+      "views": 10440,
       "isShort": true,
       "summary": "Network reliance, data privacy, and cost are three major reasons to begin building with LiteRT-LM and Gemma. To learn more, check out the Flutter Create session “How to build on-device AI in Flutter with LiteRT-LM and Gemma.”",
       "description": "Network reliance, data privacy, and cost are three major reasons to begin building with LiteRT-LM and Gemma. To learn more, check out the Flutter Create session “How to build on-device AI in Flutter with LiteRT-LM and Gemma.” \n\n#Flutter #FlutterCreate",
@@ -292,7 +333,7 @@
       "url": "https://www.youtube.com/shorts/2LZqX1TNVnQ",
       "published": "2026-12-02T17:00:08+00:00",
       "thumbnail": "https://i3.ytimg.com/vi/2LZqX1TNVnQ/hqdefault.jpg",
-      "views": 5859,
+      "views": 5876,
       "isShort": true,
       "summary": "Learn about some of the exciting new updates from Flutter 3.50 & Dart 3.14. For more information, check out the Flutter Create session “The power of Dart & Wasm.”",
       "description": "Learn about some of the exciting new updates from Flutter 3.50 & Dart 3.14. For more information, check out the Flutter Create session “The power of Dart & Wasm.”\n\n#Flutter #FlutterCreate",
@@ -335,7 +376,7 @@
       "url": "https://www.youtube.com/watch?v=dpNHTuU262o",
       "published": "2026-12-01T17:00:33+00:00",
       "thumbnail": "https://i1.ytimg.com/vi/dpNHTuU262o/hqdefault.jpg",
-      "views": 14641,
+      "views": 14695,
       "isShort": false,
       "summary": "See how global brands build beautiful multi-platform apps with Flutter. Explore real-world examples:",
       "description": "See how global brands build beautiful multi-platform apps with Flutter. Explore real-world examples: https://flutter.dev/showcase \n\nWatch more Flutter Dev Stories → https://goo.gle/FlutterDevStories\n\n Subscribe to Flutter → http://goo.gle/FlutterYT \n\n#Flutter",
@@ -374,7 +415,7 @@
       "url": "https://www.youtube.com/shorts/s8qwc_ayZFw",
       "published": "2026-11-30T18:00:32+00:00",
       "thumbnail": "https://i4.ytimg.com/vi/s8qwc_ayZFw/hqdefault.jpg",
-      "views": 7303,
+      "views": 7312,
       "isShort": true,
       "summary": "Ready to upgrade how you build custom design systems in Flutter? Discover the latest changes to the base widget layer, how to style with Mix and Remix, and how to verify your UI's look and feel using Widgetbook. Watch the full Flutter Create session, “The new way to build custom design libraries with Flutter.”",
       "description": "Ready to upgrade how you build custom design systems in Flutter? Discover the latest changes to the base widget layer, how to style with Mix and Remix, and how to verify your UI's look and feel using Widgetbook. Watch the full Flutter Create session, “The new way to build custom design libraries with Flutter.”\n\n#Flutter #FlutterCreate",
@@ -412,7 +453,7 @@
       "url": "https://www.youtube.com/shorts/xfeon9ItNL0",
       "published": "2026-11-25T17:00:34+00:00",
       "thumbnail": "https://i1.ytimg.com/vi/xfeon9ItNL0/hqdefault.jpg",
-      "views": 5510,
+      "views": 5519,
       "isShort": true,
       "summary": "Eric Windmill, a Developer Relations Engineer, explains why you should use the Dart and Flutter MCP server. To learn more, head over to the Flutter Create session “AI dev tools & evals to ensure AI agent reliability.”",
       "description": "Eric Windmill, a Developer Relations Engineer, explains why you should use the Dart and Flutter MCP server. To learn more, head over to the Flutter Create session “AI dev tools & evals to ensure AI agent reliability.”\n\n\n#Flutter #FlutterCreate",
@@ -454,7 +495,7 @@
       "url": "https://www.youtube.com/shorts/PxjCuzmIcu8",
       "published": "2026-11-24T17:00:10+00:00",
       "thumbnail": "https://i1.ytimg.com/vi/PxjCuzmIcu8/hqdefault.jpg",
-      "views": 6833,
+      "views": 6839,
       "isShort": true,
       "summary": "",
       "description": "Check out the Flutter Create session “Build a webOS app with Flutter and webOS SDK” with Abdallah Shaban, Product Manager, and Jinho Chung, LG webOS Engineer. You’ll learn about the webOS Flutter SDK and how to build apps that target webOS devices which include TVs and smart monitors.\n\n#Flutter #FlutterCreate",
@@ -490,7 +531,7 @@
       "url": "https://www.youtube.com/watch?v=-kimq8DSyVQ",
       "published": "2026-11-23T17:00:11+00:00",
       "thumbnail": "https://i2.ytimg.com/vi/-kimq8DSyVQ/hqdefault.jpg",
-      "views": 13205,
+      "views": 13229,
       "isShort": false,
       "summary": "Welcome to the Notable Commits series. Notable commits are a curated list of pull requests that have landed in the Flutter framework's \"flutter/flutter\" repo each week. From Material and Cupertino package decoupling and Flutter GPU compute shaders to DevTools accessibility checks, satellite desktop windows, and custom…",
       "description": "Contribute to Flutter→ http://g.dev/flutter/contribute\nLearn more about our pluggle platforms initiative → https://g.dev/flutter/flutter-tools\n\nWelcome to the Notable Commits series. Notable commits are a curated list of pull requests that have landed in the Flutter framework's \"flutter/flutter\" repo each week. From Material and Cupertino package decoupling and Flutter GPU compute shaders to DevTools accessibility checks, satellite desktop windows, and custom build extensions, this October 2026 recap showcases how Google and the global Flutter community are advancing the framework together.\n\nChapters:\n0:00 - Intro\n0:32 - Framework and widgets\n2:44 - Accessibility\n4:14 - Engine and graphics\n6:10 - Web platform\n7:30 - Android platform\n8:35 - iOS platform\n9:34 - Desktop platforms\n10:52 - Tooling and developer experience\n12:25 - First-time contributors\n\nSubscribe to Flutter → http://goo.gle/FlutterYT \n\n#Flutter",
@@ -531,7 +572,7 @@
       "url": "https://www.youtube.com/shorts/37i6b3TT2kM",
       "published": "2026-11-20T15:30:37+00:00",
       "thumbnail": "https://i4.ytimg.com/vi/37i6b3TT2kM/hqdefault.jpg",
-      "views": 4517,
+      "views": 4528,
       "isShort": true,
       "summary": "You asked, we answered! Mariam Hasnany, Product Manager, shares how to automatically update Skills for Dart and Flutter. If you install the agent plugin from the official marketplace of your agent then depending on the agent it will automatically update or there should be an option to enable auto-update.",
       "description": "You asked, we answered! Mariam Hasnany, Product Manager, shares how to automatically update Skills for Dart and Flutter. If you install the agent plugin from the official marketplace of your agent then depending on the agent it will automatically update or there should be an option to enable auto-update. Currently we have our plugin available for antigravity and cursor and are working on getting it into other agent markeplaces officially. That said whether you install the plugin from the marketplace or manually, the benefit with the plugin is you get our latest skills, rules, MCP, and any other AI tool we've released. If you just want the skills, you will have manually update with npx skills update or dart run skills@ get in each repo you installed them.\n\nCheck out → flutter.dev/events\n\nWatch more Flutter Create → https://g.dev/flutter/create \n\n#FlutterCreate  #Flutter",
@@ -2501,16 +2542,17 @@
     },
     "2026-12-12": {
       "ids": [
+        "0q6cFma4oqE",
         "Hh-lM_KM_1I",
         "uZmhy7G37Rg"
       ],
       "style": 2,
-      "digest": "الأسبوع ده فلاتر ركزت على تحسين الأداء وتسهيل التعامل مع الـ native (كود نظام الموبايل الأساسي). أداة Pigeon بقت بتخليك تعمل plugin بكود Dart منظم وبتقلل الأخطاء اللي ممكن تحصل وأنت بتربط فلاتر بالسيستم. كمان فيه تحديثات كبيرة في الـ UI خلت الأنيميشن والخطوط شكلها أحسن وبقت متوافقة أكتر مع أجهزة أندرويد ولينكس. الفكرة كلها إنهم بيحاولوا يخلوا تجربة المستخدم ناعمة جداً وسريعة من غير مجهود كبير منك كـ developer.",
+      "digest": "يا صاحبي، الأسبوع ده Flutter ركزت على إنها تسهل حياتنا وحياة المصممين معانا وتخلي الأداء أحسن بكتير. نزلوا تحديثات في Pigeon عشان نربط الكود الـ Native (كود الموبايل الأصلي) بـ Dart بسهولة ومن غير وجع دماغ. كمان حسنوا الأداء جداً في الـ Scrolling (التحريك لفوق وتحت) والأنيميشن عشان الأبلكيشن يبقى ناعم، وخلوا حركة الكيبورد في Android متناسقة. Flutter كمان بتشجع الـ designers يدخلوا في الكود ويجربوا التصميمات فوراً بفضل الـ Hot Reload (ميزة بتحدث الكود فوراً من غير ما تقفل البرنامج).",
       "highlights": [
-        "استخدم Pigeon عشان تعمل plugin بربط Dart بالـ native عن طريق Contract-based API (اتفاق محدد للكود) بيخلي شغلك منظم وبعيد عن التعقيد.",
-        "تحديثات Material 3 Expressive جابت الـ motion springs (اللي بتخلي الأنيميشن شكله واقعي) والـ typography لضبط الخطوط تلقائياً.",
-        "تحسين الـ Scrolling عن طريق كاش للـ item extents (مساحات العناصر) بيخلي اللستة تتحرك بسرعة من غير ما الجهاز يتعب في الحسابات.",
-        "حل مشكلة الـ Keyboard Jump في أندرويد عشان حركة الكيبورد وهي بتفتح تبقى متزامنة وسلسة مع الـ UI."
+        "أداة Pigeon بتبسط الـ Native Interop (التواصل مع نظام الموبايل) وبتقلل الأخطاء وتخليك تتعامل بـ Dart بس من غير ما تغرق في تفاصيل الـ Native.",
+        "تحديثات Material 3 Expressive بتضيف motion springs (حركة سوستة واقعية) وبتخلي الـ UI سلس جداً بسبب تحسين الـ Flutter GPU اللي بيبعت الشغل للـ Raster thread (الجزء اللي بيرسم فعلياً على الشاشة).",
+        "تحسين الـ scrolling عن طريق كاش للـ item extents (بيخزن أحجام العناصر) عشان اللستة تتحرك بسرعة من غير ما الجهاز يحسب حجم كل عنصر كل شوية.",
+        "دعم معمارية RISC-V (نوع جديد من المعالجات) لنسخة الـ Linux، وده بيفتح الباب إن Flutter يشتغل على أجهزة أكتر وأي هاردوير جديد."
       ]
     }
   }
