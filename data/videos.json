@@ -3,15 +3,57 @@
     "name": "Flutter",
     "url": "https://www.youtube.com/@flutterdev"
   },
-  "updatedAt": "2026-12-20T14:01:24+00:00",
+  "updatedAt": "2026-12-21T17:30:17+00:00",
   "videos": [
+    {
+      "id": "TsbZ6zTAPrk",
+      "title": "Flutter starter architecture template",
+      "url": "https://www.youtube.com/shorts/TsbZ6zTAPrk",
+      "published": "2026-12-21T17:00:28+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/TsbZ6zTAPrk/hqdefault.jpg",
+      "views": 145,
+      "isShort": true,
+      "summary": "Discover how Buzz, an open-source workspace where humans and AI agents work together. With features like hot reload for rapid testing and a single codebase for iOS and Android, Flutter was the perfect solution. Hear directly from the Buzz team on how Flutter provided the speed, reliability, and efficiency required to…",
+      "description": "Discover how Buzz, an open-source workspace where humans and AI agents work together. With features like hot reload for rapid testing and a single codebase for iOS and Android, Flutter was the perfect solution. Hear directly from the Buzz team on how Flutter provided the speed, reliability, and efficiency required to thrive in a high-demand market. In this video, the Buzz team highlights using Riverpod, flutter_hooks, gpt_markdown, and nostr packages. \n\nFor more information, check out the related video!\n\n#Flutter\n\nWatch more Flutter Dev Stories → https://goo.gle/FlutterDevStories \n\nProducts Mentioned: Flutter",
+      "tags": [
+        "shorts",
+        "ai"
+      ],
+      "ai": {
+        "about": "الفيديو بيتكلم عن إزاي تستخدم architecture template (نظام تنظيم كود جاهز) عشان تبدأ مشاريع Flutter بسرعة بأساس متين ومتجرب.",
+        "points": [
+          "استخدام template جاهز بيخليك تبدأ أي مشروع بأساس قوي من غير ما تبني كل حاجة من الصفر.",
+          "الـ packages بتوفر وقت ومجهود كبير بدل ما تعيد اختراع العجلة في كل تطبيق.",
+          "المطور بيعتمد بشكل أساسي على Riverpod (لإدارة حالة التطبيق) و Flutter Hooks عشان يسهلوا كتابة الكود.",
+          "فيه packages تانية مهمة استخدمها زي GPT Markdown عشان يظهر ردود الـ AI بشكل منظم و Nostr (بروتوكول للتواصل اللامركزي)."
+        ],
+        "verdict": "مفيد لو عايز تعرف إيه الـ packages اللي بتشكل أساس قوي للمشاريع الكبيرة، والملخص كافي جداً.",
+        "terms": [
+          {
+            "term": "Riverpod",
+            "meaning": "مكتبة بتخليك تتحكم في البيانات اللي بتظهر في التطبيق وتحدثها بسهولة في كل الصفحات."
+          },
+          {
+            "term": "Flutter Hooks",
+            "meaning": "أداة بتخليك تعيد استخدام الـ logic بتاعك وتقلل زحمة الكود جوه الـ Widgets."
+          },
+          {
+            "term": "Nostr",
+            "meaning": "نظام تواصل مفتوح بيخلي التطبيقات تشتغل بشكل لامركزي من غير سيرفر واحد يتحكم فيها."
+          }
+        ],
+        "source": "video",
+        "model": "gemini-3-flash-preview",
+        "style": 2
+      }
+    },
     {
       "id": "IFs59hhmeFE",
       "title": "A2UI 1.0 Updates",
       "url": "https://www.youtube.com/shorts/IFs59hhmeFE",
       "published": "2026-12-17T17:00:17+00:00",
       "thumbnail": "https://i2.ytimg.com/vi/IFs59hhmeFE/hqdefault.jpg",
-      "views": 5274,
+      "views": 6107,
       "isShort": true,
       "summary": "What A2UI 1.0 means for Flutter devs Andrew Brogdon, a Developer Relation Engineer, shares updates to A2UI 1.0 from higher quality designs, to faster response times and more! To learn more about, check out the Flutter Create episode “What A2UI 1.0 means for Flutter devs.”",
       "description": "What A2UI 1.0 means for Flutter devs\n Andrew Brogdon, a Developer Relation Engineer, shares updates to A2UI 1.0 from higher quality designs, to  faster response times and more! To learn more about, check out the Flutter Create episode “What A2UI 1.0 means for Flutter devs.”\n\n\n#Flutter #FlutterCreate",
@@ -48,7 +90,7 @@
       "url": "https://www.youtube.com/shorts/0q6cFma4oqE",
       "published": "2026-12-16T17:00:32+00:00",
       "thumbnail": "https://i1.ytimg.com/vi/0q6cFma4oqE/hqdefault.jpg",
-      "views": 3247,
+      "views": 3479,
       "isShort": true,
       "summary": "Discover how Buzz, an open-source workspace where humans and AI agents work together. With features like hot reload for rapid testing and a single codebase for iOS and Android, Flutter was the perfect solution. Hear directly from the Buzz team on how Flutter provided the speed, reliability, and efficiency required to…",
       "description": "Discover how Buzz, an open-source workspace where humans and AI agents work together. With features like hot reload for rapid testing and a single codebase for iOS and Android, Flutter was the perfect solution. Hear directly from the Buzz team on how Flutter provided the speed, reliability, and efficiency required to thrive in a high-demand market. For more information, check out the related video!\n\n#Flutter\n\nWatch more Flutter Dev Stories → https://goo.gle/FlutterDevStories \n\nProducts Mentioned: Flutter",
@@ -89,7 +131,7 @@
       "url": "https://www.youtube.com/watch?v=Hh-lM_KM_1I",
       "published": "2026-12-15T19:14:18+00:00",
       "thumbnail": "https://i1.ytimg.com/vi/Hh-lM_KM_1I/hqdefault.jpg",
-      "views": 18438,
+      "views": 19106,
       "isShort": false,
       "summary": "Welcome to the Notable Commits series. Notable commits are a curated list of pull requests that have landed in the Flutter framework's \"flutter/flutter\" and \"flutter/packages\" repos each week. From Material 3 Expressive springs, typography, and buttons to multi-threaded Flutter GPU recording, Android Impeller shader…",
       "description": "Contribute to Flutter → https://g.dev/flutter/contribute\nFlutter Notable Commits → https://goo.gle/4wGTvFb\n\nWelcome to the Notable Commits series. Notable commits are a curated list of pull requests that have landed in the Flutter framework's \"flutter/flutter\" and \"flutter/packages\" repos each week. From Material 3 Expressive springs, typography, and buttons to multi-threaded Flutter GPU recording, Android Impeller shader prewarming, Linux RISC-V support, and SVG filters, this November 2026 year-end recap showcases how Google and the global Flutter community are advancing the framework together.\n\nTry out new features as they land on the main channel! For example, try the new Material 3 Expressive motion springs and buttons in material_ui or spin up a package with flutter create -t package, and let us know what you think on GitHub.\n\n\nChapters:\n0:00 - Intro\n0:30 - Material 3 Expressive\n1:32 - Framework and widgets\n2:41 - Accessibility\n3:15 - Engine and graphics\n4:26 - Web platform\n5:01 - Android platform\n5:37 - iOS platform\n6:13 - Desktop platforms\n7:05 - Tooling and developer experience\n8:34 - Packages and plugins\n9:11 - First-time contributors\n\n\nSubscribe to Flutter → http://goo.gle/FlutterYT \n\n#Flutter",
@@ -131,7 +173,7 @@
       "url": "https://www.youtube.com/shorts/uZmhy7G37Rg",
       "published": "2026-12-14T17:00:08+00:00",
       "thumbnail": "https://i2.ytimg.com/vi/uZmhy7G37Rg/hqdefault.jpg",
-      "views": 3526,
+      "views": 3717,
       "isShort": true,
       "summary": "",
       "description": "Check out the Flutter Create session “Flutter interop with Pigeon FFI” to get started.\n\n#Flutter #FlutterCreate",
@@ -171,7 +213,7 @@
       "url": "https://www.youtube.com/shorts/siiQdMJpSPo",
       "published": "2026-12-11T17:00:03+00:00",
       "thumbnail": "https://i4.ytimg.com/vi/siiQdMJpSPo/hqdefault.jpg",
-      "views": 5850,
+      "views": 5923,
       "isShort": true,
       "summary": "Learn how to create desktop apps that pop with the Flutter Create session “Multi-window on desktop with Flutter.” Loïc shares how you can use Flutter’s experimental windowing APIs to take your desktop app to the next level.",
       "description": "Learn how to create desktop apps that pop with the Flutter Create session “Multi-window on desktop with Flutter.” Loïc shares how you can use Flutter’s experimental windowing APIs to take your desktop app to the next level.\n\n\n#Flutter #FlutterCreate",
@@ -212,7 +254,7 @@
       "url": "https://www.youtube.com/watch?v=r9asTZYLjF0",
       "published": "2026-12-08T19:30:16+00:00",
       "thumbnail": "https://i3.ytimg.com/vi/r9asTZYLjF0/hqdefault.jpg",
-      "views": 10790,
+      "views": 10978,
       "isShort": false,
       "summary": "Use records in Dart as lightweight, immutable, anonymous data structures with positional and named fields for cleaner data passing.",
       "description": "Documentation→https://g.dev/flutter/records-docs\n\nUse records in Dart as lightweight, immutable, anonymous data structures with positional and named fields for cleaner data passing.\n\n#Flutter #TechniqueOfTheWeek \n\nWatch more Technique of the Week → https://goo.gle/FlutterTechnique\nSubscribe to Flutter → http://goo.gle/FlutterYT",
@@ -254,7 +296,7 @@
       "url": "https://www.youtube.com/shorts/FzKb8kB_Zvo",
       "published": "2026-12-08T15:00:58+00:00",
       "thumbnail": "https://i3.ytimg.com/vi/FzKb8kB_Zvo/hqdefault.jpg",
-      "views": 3206,
+      "views": 3219,
       "isShort": true,
       "summary": "You asked, we answered! James Williams, a Developer Relations Engineer, answers if Dart JNI could replace MethodChannel?",
       "description": "You asked, we answered! James Williams, a Developer Relations Engineer, answers if Dart JNI could replace MethodChannel?\n\nWatch more Flutter Create → https://g.dev/flutter/create \n\n\n#FlutterCreate  #Flutter",
@@ -295,7 +337,7 @@
       "url": "https://www.youtube.com/shorts/E0Jc4Q8NjAQ",
       "published": "2026-12-07T17:00:09+00:00",
       "thumbnail": "https://i2.ytimg.com/vi/E0Jc4Q8NjAQ/hqdefault.jpg",
-      "views": 5252,
+      "views": 5271,
       "isShort": true,
       "summary": "Discover how Buzz, an open-source workspace where humans and AI agents work together. With features like hot reload for rapid testing and a single codebase for iOS and Android, Flutter was the perfect solution. Hear directly from the Buzz team on how Flutter provided the speed, reliability, and efficiency required to…",
       "description": "Discover how Buzz, an open-source workspace where humans and AI agents work together. With features like hot reload for rapid testing and a single codebase for iOS and Android, Flutter was the perfect solution. Hear directly from the Buzz team on how Flutter provided the speed, reliability, and efficiency required to thrive in a high-demand market. For more information, check out the related video!\n\n#Flutter \n\nWatch more Flutter Dev Stories → https://goo.gle/FlutterDevStories \n\nProducts Mentioned: Flutter",
@@ -332,7 +374,7 @@
       "url": "https://www.youtube.com/shorts/ZsdANYmU--4",
       "published": "2026-12-03T17:00:10+00:00",
       "thumbnail": "https://i3.ytimg.com/vi/ZsdANYmU--4/hqdefault.jpg",
-      "views": 10671,
+      "views": 10769,
       "isShort": true,
       "summary": "Network reliance, data privacy, and cost are three major reasons to begin building with LiteRT-LM and Gemma. To learn more, check out the Flutter Create session “How to build on-device AI in Flutter with LiteRT-LM and Gemma.”",
       "description": "Network reliance, data privacy, and cost are three major reasons to begin building with LiteRT-LM and Gemma. To learn more, check out the Flutter Create session “How to build on-device AI in Flutter with LiteRT-LM and Gemma.” \n\n#Flutter #FlutterCreate",
@@ -370,7 +412,7 @@
       "url": "https://www.youtube.com/shorts/2LZqX1TNVnQ",
       "published": "2026-12-02T17:00:08+00:00",
       "thumbnail": "https://i3.ytimg.com/vi/2LZqX1TNVnQ/hqdefault.jpg",
-      "views": 5973,
+      "views": 6007,
       "isShort": true,
       "summary": "Learn about some of the exciting new updates from Flutter 3.50 & Dart 3.14. For more information, check out the Flutter Create session “The power of Dart & Wasm.”",
       "description": "Learn about some of the exciting new updates from Flutter 3.50 & Dart 3.14. For more information, check out the Flutter Create session “The power of Dart & Wasm.”\n\n#Flutter #FlutterCreate",
@@ -413,7 +455,7 @@
       "url": "https://www.youtube.com/watch?v=dpNHTuU262o",
       "published": "2026-12-01T17:00:33+00:00",
       "thumbnail": "https://i1.ytimg.com/vi/dpNHTuU262o/hqdefault.jpg",
-      "views": 14891,
+      "views": 14949,
       "isShort": false,
       "summary": "See how global brands build beautiful multi-platform apps with Flutter. Explore real-world examples:",
       "description": "See how global brands build beautiful multi-platform apps with Flutter. Explore real-world examples: https://flutter.dev/showcase \n\nWatch more Flutter Dev Stories → https://goo.gle/FlutterDevStories\n\n Subscribe to Flutter → http://goo.gle/FlutterYT \n\n#Flutter",
@@ -452,7 +494,7 @@
       "url": "https://www.youtube.com/shorts/s8qwc_ayZFw",
       "published": "2026-11-30T18:00:32+00:00",
       "thumbnail": "https://i4.ytimg.com/vi/s8qwc_ayZFw/hqdefault.jpg",
-      "views": 7411,
+      "views": 7422,
       "isShort": true,
       "summary": "Ready to upgrade how you build custom design systems in Flutter? Discover the latest changes to the base widget layer, how to style with Mix and Remix, and how to verify your UI's look and feel using Widgetbook. Watch the full Flutter Create session, “The new way to build custom design libraries with Flutter.”",
       "description": "Ready to upgrade how you build custom design systems in Flutter? Discover the latest changes to the base widget layer, how to style with Mix and Remix, and how to verify your UI's look and feel using Widgetbook. Watch the full Flutter Create session, “The new way to build custom design libraries with Flutter.”\n\n#Flutter #FlutterCreate",
@@ -490,7 +532,7 @@
       "url": "https://www.youtube.com/shorts/xfeon9ItNL0",
       "published": "2026-11-25T17:00:34+00:00",
       "thumbnail": "https://i1.ytimg.com/vi/xfeon9ItNL0/hqdefault.jpg",
-      "views": 5553,
+      "views": 5567,
       "isShort": true,
       "summary": "Eric Windmill, a Developer Relations Engineer, explains why you should use the Dart and Flutter MCP server. To learn more, head over to the Flutter Create session “AI dev tools & evals to ensure AI agent reliability.”",
       "description": "Eric Windmill, a Developer Relations Engineer, explains why you should use the Dart and Flutter MCP server. To learn more, head over to the Flutter Create session “AI dev tools & evals to ensure AI agent reliability.”\n\n\n#Flutter #FlutterCreate",
@@ -532,7 +574,7 @@
       "url": "https://www.youtube.com/shorts/PxjCuzmIcu8",
       "published": "2026-11-24T17:00:10+00:00",
       "thumbnail": "https://i1.ytimg.com/vi/PxjCuzmIcu8/hqdefault.jpg",
-      "views": 6850,
+      "views": 6855,
       "isShort": true,
       "summary": "",
       "description": "Check out the Flutter Create session “Build a webOS app with Flutter and webOS SDK” with Abdallah Shaban, Product Manager, and Jinho Chung, LG webOS Engineer. You’ll learn about the webOS Flutter SDK and how to build apps that target webOS devices which include TVs and smart monitors.\n\n#Flutter #FlutterCreate",
@@ -2591,6 +2633,19 @@
         "تحسينات الـ Flutter GPU والـ Scrolling cache بتخلي الـ UI سلس وما يقطعش لأنها بتخفف الحمل عن الـ Raster thread (الجزء اللي بيرسم فعليًا على الشاشة).",
         "تحديث A2UI 1.0 بيسمح بعمل Generative UI (واجهات مستخدم ذكية بتتغير حسب الطلب) وده بيخلي الـ Agent (الذكاء الاصطناعي اللي بيدير الحوار) يبني شاشات كاملة للمستخدم.",
         "ميزة الـ Hot Reload بتخلي الـ Designers والـ Developers يجربوا التعديلات فوراً على الـ Simulator (برنامج بيشغل موبايل وهمي على الكمبيوتر) وده بيسرع الشغل جداً."
+      ]
+    },
+    "2026-12-19": {
+      "ids": [
+        "TsbZ6zTAPrk"
+      ],
+      "style": 2,
+      "digest": "الأسبوع ده التركيز كان على إزاي تبدأ مشروعك صح وبسرعة من غير ما تضيع وقت في التأسيس. نزلوا Architecture template (نظام تنظيم كود جاهز) بيوفر عليك مجهود بناء الهيكل الأساسي من الصفر. الفكرة إنك تستخدم أساس متجرب وقوي عشان تضمن إن تطبيقك هيكبر بشكل سليم. ده بيخليك تركز في الميزات المهمة لتطبيقك بدل ما تعيد اختراع العجلة كل مرة.",
+      "highlights": [
+        "الـ Flutter starter architecture template بيسندك بأساس متين يخليك تبدأ مشاريعك باحترافية وسرعة بدل ما تبدأ من الصفر.",
+        "الاعتماد على Riverpod (اللي بينظم بيانات التطبيق الـ State) و Flutter Hooks بيخلي كتابة الكود أسهل وأنضف بكتير.",
+        "استخدم package الـ GPT Markdown عشان تعرض ردود الـ AI بشكل منسق وجميل بدل ما تظهر ككلام سايح على بعضه.",
+        "ممكن تستكشف Nostr (بروتوكول تواصل مش محتاج سيرفر مركزي) لو عايز تبني تطبيقات تواصل متطورة بأسلوب جديد."
       ]
     }
   }
